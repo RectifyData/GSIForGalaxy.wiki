@@ -13,6 +13,9 @@
 </p>
 
 <p>
+
+# Approved devices
+
 These GSIs are only working on devices featuring an Exynos CPU. I tried them on these CPUs:
 
 - Exynos 7870
