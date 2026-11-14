@@ -1,4 +1,4 @@
-cawilliamson's GSIs are bootable only on **Exynos and MediaTek** devices. Below there's a list.
+cawilliamson's GSIs are bootable only on **Exynos and kind of MediaTek** devices. Below there's a list.
 
 **Notice I don't own any of the tested devices.**
 
