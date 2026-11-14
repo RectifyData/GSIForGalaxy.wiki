@@ -7,9 +7,13 @@
   <a href="https://github.com/MisterZtr">MisterZtr</a>.
 </p>
 
-<p>
- Being the opposite, these were only approved on Snapdragon phones.
-</p>
+
+# Being the exact opposite, these were only approved on Snapdragon phones.
+- Galaxy A20s (Snapdragon 450)
+- Tab A 2019 (Snapdragon 429)
+
+I believe that these only work on budget CPUs as well, including these phones that were tested have a buggy bootloader.
+
 
 <h2>GSI Downloads</h2>
 
